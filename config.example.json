@@ -1,0 +1,1 @@
+{"api_key":"在这里填你的API密钥","base_url":"https://generativelanguage.googleapis.com/v1beta/openai","interval_seconds":8,"model":"gemini-3.5-flash-lite","team_profile":"在这里填写你的队伍配置，例如：号1 辅助 速度1160 技能天降甘霖/天地护法；号2 封印 速度1482；号3 法系 速度299。速度序：号2 > 号1 > 号3。"}
